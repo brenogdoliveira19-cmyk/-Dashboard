@@ -1,0 +1,72 @@
+body {
+    font-family: 'Courier New', monospace;
+    color: white;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #60a5fa;
+}
+
+.painel {
+    background-color: #1f2937;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.5);
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#mensagem {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.status,
+.sensor {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #374151;
+    font-size: 18px;
+}
+
+.normal {
+    color: #22c55e;
+}
+
+.alerta {
+    color: orange;
+}
+
+.perigo {
+    color: red;
+    font-weight: bold;
+}
